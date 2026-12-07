@@ -96,3 +96,29 @@ This research paper is openly available for academic reading, critical examinati
 ### Acknowledgement
 
 The author welcomes constructive scientific feedback, independent examination and future investigation of the proposed hypothesis.
+
+### Scientific Keywords
+
+Rahu, Ketu, Dual Shadow Spot Model, Shadow Planet Hypothesis, Nodal Dynamics, Solar Geometry, Astronomical Hypothesis, Theoretical Astrophysics, Celestial Mechanics, Astronomy, Cosmology, Independent Scientific Research.
+
+### Research Classification
+
+- Primary Field: Astronomy
+- Secondary Field: Astrophysics
+- Related Field: Cosmology
+- Research Approach: Exploratory theoretical modelling
+- Verification Status: Hypothesis requiring independent observational and mathematical testing.
+
+### Research Limitations and Future Work
+
+The Rahu–Ketu Dual Shadow Spot Model is an exploratory theoretical proposal. Its central assumptions and predicted phenomena have not yet been independently verified through astronomical observations or experimental measurements.
+
+### Further research is required to:
+
+1. Examine the mathematical consistency of the proposed model.
+2. Evaluate the proposed 6.4 AU radial distance.
+3. Analyse the geometrical implications of the proposed 180-degree separation.
+4. Compare the model with established astronomical observations and celestial mechanics.
+5. Develop measurable predictions that could distinguish the hypothesis from existing explanations.
+
+The model should therefore be regarded as a subject for further investigation rather than an established astronomical theory.
