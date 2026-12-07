@@ -68,3 +68,31 @@ This work presents a theoretical hypothesis and should not be interpreted as an 
 Support the scientific research and educational activities of Kisro Foundation.
 
 https://kisrofoundation.github.io/research-support-/
+
+---
+
+### Publication Information
+
+Research Title: Rahu–Ketu Dual Shadow Spot Model
+
+### Author: Dineshkumar Lalgi
+
+Affiliation: Independent Researcher, Kisro Foundation
+
+Research Area: Astronomy, Astrophysics and Cosmology
+
+Publication Type: Independent Theoretical Research
+
+Publication Year: 2026
+
+DOI: https://doi.org/10.5281/zenodo.24917793
+
+Version: 1.0
+
+### Research Availability
+
+This research paper is openly available for academic reading, critical examination and scientific discussion.
+
+### Acknowledgement
+
+The author welcomes constructive scientific feedback, independent examination and future investigation of the proposed hypothesis.
