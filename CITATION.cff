@@ -1,2 +1,15 @@
-doi: "10.5281/zenodo.24917793"
-license: "CC-BY-4.0"
+
+
+cff-version: 1.2.0
+message: "If you use this research work, please cite it as follows."
+title: "Rahu-Ketu Dual Shadow Spot Model (RK-DSSM)"
+authors:
+
+- family-names: Lalgi
+  given-names: Dineshkumar
+  affiliation: Kisro Foundation
+  doi: "10.5281/zenodo.24917793"
+  date-released: "2026-12-07"
+  version: 1.0.0
+  license: CC-BY-4.0
+  repository-code: "https://github.com/kisrofoundation/Rahu-Ketu-Dual-Shadow-Spot-ModelFinal"
