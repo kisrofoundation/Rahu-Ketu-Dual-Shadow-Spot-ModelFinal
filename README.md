@@ -122,3 +122,11 @@ The Rahu–Ketu Dual Shadow Spot Model is an exploratory theoretical proposal. I
 5. Develop measurable predictions that could distinguish the hypothesis from existing explanations.
 
 The model should therefore be regarded as a subject for further investigation rather than an established astronomical theory.
+
+### Updated Research Paper (PDF)
+
+The updated edition includes an additional scientific clarification concerning the proposed 67° solar axial inclination parameter.
+
+"Download Updated Research Paper (PDF)" (update.pdf)
+
+Note: This updated edition supplements the original research paper. The proposed 67° parameter remains a hypothetical model assumption and is not an established measurement of the Sun's actual axial inclination.
